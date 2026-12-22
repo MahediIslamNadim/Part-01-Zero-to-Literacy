@@ -1,2 +1,14 @@
-# Part-01-Zero-to-Literacy
-Part 01: Zero to Literacy &amp; Kids Awakening — Stories, Numbers, Curiosity, and Audio-Visual Read-Aloud Foundations
+# Part 01: Zero to Literacy & Kids Awakening
+
+**স্তর:** Level 0 (নিরক্ষর মানুষ ও ছোট বাচ্চাদের জন্য শূন্য থেকে শুরু)
+
+## এই Part-এ কী কী থাকবে
+* `01-stories-and-curiosity/` — "কেন?" প্রশ্ন করার অভ্যাস ও পর্যবেক্ষণমূলক গল্প
+* `02-language-and-reading/` — ছবি ও অডিওর মাধ্যমে ভাষা ও অক্ষরজ্ঞান
+* `03-numbers-and-patterns/` — দৈনন্দিন বস্তু দিয়ে সংখ্যা ও প্যাটার্ন চেনা
+* `04-mentor-read-aloud-scripts/` — বাবা-মা ও মেন্টরদের জন্য `Socratic Method` স্ক্রিপ্ট
+
+## নেভিগেশন
+| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
+| :--- | :--- | :--- |
+| [Part-00-Master-Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-02-Thinking-Logic-Math](https://github.com/MahediIslamNadim/Part-02-Thinking-Logic-Math) |
