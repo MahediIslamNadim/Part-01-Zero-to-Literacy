@@ -2,7 +2,11 @@
 
 **স্তর:** Level 0 (নিরক্ষর মানুষ ও ছোট বাচ্চাদের জন্য শূন্য থেকে শুরু)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: পিঁপড়া কীভাবে রাস্তা চেনে? — কৌতূহল, পর্যবেক্ষণ ও দলবদ্ধ বুদ্ধিমত্তা](./01-stories-and-curiosity/lesson-01-ant-and-curiosity.md) | [Audio / Read-Aloud Script](./01-stories-and-curiosity/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-stories-and-curiosity/` — "কেন?" প্রশ্ন করার অভ্যাস ও পর্যবেক্ষণমূলক গল্প
 * `02-language-and-reading/` — ছবি ও অডিওর মাধ্যমে ভাষা ও অক্ষরজ্ঞান
 * `03-numbers-and-patterns/` — দৈনন্দিন বস্তু দিয়ে সংখ্যা ও প্যাটার্ন চেনা
