@@ -4,7 +4,8 @@
 
 ## প্রকাশিত অধ্যায়সমূহ
 
-1. [Lesson 01: পিঁপড়া কীভাবে রাস্তা চেনে? — কৌতূহল, পর্যবেক্ষণ ও দলবদ্ধ বুদ্ধিমত্তা](./01-stories-and-curiosity/lesson-01-ant-and-curiosity.md) | [Audio / Read-Aloud Script](./01-stories-and-curiosity/lesson-01-audio-script.txt)
+1. [Lesson 01: পিঁপড়া কীভাবে রাস্তা চেনে? — কৌতূহল, পর্যবেক্ষণ ও দলবদ্ধ বুদ্ধিমত্তা](./01-stories-and-curiosity/lesson-01-ant-and-curiosity.md) | [Audio Script](./01-stories-and-curiosity/lesson-01-audio-script.txt)
+2. [Lesson 02: আকাশ নীল কেন, আর বিকেলে সূর্য লাল হয়ে যায় কেন? — আলো ও রঙের সহজ গল্প](./01-stories-and-curiosity/lesson-02-why-is-the-sky-blue.md) | [Audio Script](./01-stories-and-curiosity/lesson-02-audio-script.txt)
 
 ## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-stories-and-curiosity/` — "কেন?" প্রশ্ন করার অভ্যাস ও পর্যবেক্ষণমূলক গল্প
