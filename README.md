@@ -1,9 +1,10 @@
-# Part 01: Zero to Literacy & Wonder (শূন্য থেকে শুরু)
+# Part 01: Zero to Literacy (গল্প, কৌতূহল ও প্রকৃতি পর্যবেক্ষণ)
 
-একদম শূন্য (Zero Level) থেকে গল্প, কৌতূহল এবং প্রকৃতির সহজ পর্যবেক্ষণের মাধ্যমে শেখার যাত্রা শুরু করার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
-- **Lesson 01:** [পিঁপড়ে ও কৌতূহলের গল্প — শেখার শুরু কীভাবে হয়?](01-stories-and-curiosity/lesson-01-ant-and-curiosity.md) | [অডিও স্ক্রিপ্ট](01-stories-and-curiosity/lesson-01-audio-script.txt)
-- **Lesson 02:** [আকাশ কেন নীল হয়? — সূর্যের আলো ও রঙের সহজ গল্প](01-stories-and-curiosity/lesson-02-why-is-the-sky-blue.md) | [অডিও স্ক্রিপ্ট](01-stories-and-curiosity/lesson-02-audio-script.txt)
-- **Lesson 03:** [গাছেরা কীভাবে সূর্যের আলো দিয়ে খাবার রান্না করে? — Photosynthesis-এর সহজ গল্প](02-nature-and-observation/lesson-03-how-plants-cook-food-photosynthesis.md) | [অডিও স্ক্রিপ্ট](02-nature-and-observation/lesson-03-audio-script.txt)
+- **Lesson 01:** [পিঁপড়ে ও কৌতূহলের গল্প](01-stories-and-curiosity/lesson-01-ant-and-curiosity.md) | [অডিও স্ক্রিপ্ট](01-stories-and-curiosity/lesson-01-audio-script.txt)
+- **Lesson 02:** [আকাশ কেন নীল হয়?](01-stories-and-curiosity/lesson-02-why-is-the-sky-blue.md) | [অডিও স্ক্রিপ্ট](01-stories-and-curiosity/lesson-02-audio-script.txt)
+- **Lesson 03:** [গাছের রান্নাঘর — Photosynthesis-এর সহজ গল্প](02-nature-and-observation/lesson-03-how-plants-cook-food-photosynthesis.md) | [অডিও স্ক্রিপ্ট](02-nature-and-observation/lesson-03-audio-script.txt)
+- **Lesson 04:** [পানিচক্র, মেঘ ও বৃষ্টি — নদী-সমুদ্রের পানি আকাশে উঠে আবার বৃষ্টি হয়ে ফেরে কীভাবে?](02-nature-and-observation/lesson-04-water-cycle-clouds-rain-and-rivers.md) | [অডিও স্ক্রিপ্ট](02-nature-and-observation/lesson-04-audio-script.txt)
