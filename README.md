@@ -1,6 +1,6 @@
 # Part 01: Zero to Literacy (গল্প, কৌতূহল ও প্রকৃতি পর্যবেক্ষণ)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [গাছের রান্নাঘর — Photosynthesis-এর সহজ গল্প](02-nature-and-observation/lesson-03-how-plants-cook-food-photosynthesis.md) | [অডিও স্ক্রিপ্ট](02-nature-and-observation/lesson-03-audio-script.txt)
 - **Lesson 04:** [পানিচক্র, মেঘ ও বৃষ্টি — নদী-সমুদ্রের পানি আকাশে উঠে আবার বৃষ্টি হয়ে ফেরে কীভাবে?](02-nature-and-observation/lesson-04-water-cycle-clouds-rain-and-rivers.md) | [অডিও স্ক্রিপ্ট](02-nature-and-observation/lesson-04-audio-script.txt)
 - **Lesson 05:** [হৃৎপিণ্ড ও ফুসফুস — মানুষের শরীরের ভেতরে সারাজীবন চলা অবিশ্বাস্য পাম্প ও ইঞ্জিন](03-human-body-and-earth/lesson-05-how-human-heart-and-lungs-work-like-an-engine.md) | [অডিও স্ক্রিপ্ট](03-human-body-and-earth/lesson-05-audio-script.txt)
+- **Lesson 06:** [পৃথিবীর ঘূর্ণন, দিন-রাত, ঋতু পরিবর্তন ও চাঁদের কলা](03-human-body-and-earth/lesson-06-earth-rotation-seasons-day-night-and-moon-phases.md) | [অডিও স্ক্রিপ্ট](03-human-body-and-earth/lesson-06-audio-script.txt)
