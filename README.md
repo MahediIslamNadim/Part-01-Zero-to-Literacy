@@ -12,3 +12,4 @@
 - **Lesson 06:** [পৃথিবীর ঘূর্ণন, দিন-রাত, ঋতু পরিবর্তন ও চাঁদের কলা](03-human-body-and-earth/lesson-06-earth-rotation-seasons-day-night-and-moon-phases.md) | [অডিও স্ক্রিপ্ট](03-human-body-and-earth/lesson-06-audio-script.txt)
 - **Lesson 07:** [মানুষের মস্তিষ্ক, স্মৃতি ও ঘুম — ঘুমালে আমাদের মাথায় কী ঘটে?](04-brain-senses-and-microbes/lesson-07-how-human-brain-memory-and-sleep-work.md) | [অডিও স্ক্রিপ্ট](04-brain-senses-and-microbes/lesson-07-audio-script.txt)
 - **Lesson 08:** [অদৃশ্য জগত — অণুজীব (Microbes), উপকারী ব্যাকটেরিয়া ও রোগ প্রতিরোধ ক্ষমতা](04-brain-senses-and-microbes/lesson-08-invisible-world-of-microbes-bacteria-and-immunity.md) | [অডিও স্ক্রিপ্ট](04-brain-senses-and-microbes/lesson-08-audio-script.txt)
+- **Lesson 09:** [সৌরজগৎ, নক্ষত্র ও পৃথিবী কেন প্রাণের জন্য এত অনন্য?](05-space-and-soil-ecosystems/lesson-09-solar-system-stars-and-why-earth-is-special.md) | [অডিও স্ক্রিপ্ট](05-space-and-soil-ecosystems/lesson-09-audio-script.txt)
