@@ -10,3 +10,4 @@
 - **Lesson 04:** [পানিচক্র, মেঘ ও বৃষ্টি — নদী-সমুদ্রের পানি আকাশে উঠে আবার বৃষ্টি হয়ে ফেরে কীভাবে?](02-nature-and-observation/lesson-04-water-cycle-clouds-rain-and-rivers.md) | [অডিও স্ক্রিপ্ট](02-nature-and-observation/lesson-04-audio-script.txt)
 - **Lesson 05:** [হৃৎপিণ্ড ও ফুসফুস — মানুষের শরীরের ভেতরে সারাজীবন চলা অবিশ্বাস্য পাম্প ও ইঞ্জিন](03-human-body-and-earth/lesson-05-how-human-heart-and-lungs-work-like-an-engine.md) | [অডিও স্ক্রিপ্ট](03-human-body-and-earth/lesson-05-audio-script.txt)
 - **Lesson 06:** [পৃথিবীর ঘূর্ণন, দিন-রাত, ঋতু পরিবর্তন ও চাঁদের কলা](03-human-body-and-earth/lesson-06-earth-rotation-seasons-day-night-and-moon-phases.md) | [অডিও স্ক্রিপ্ট](03-human-body-and-earth/lesson-06-audio-script.txt)
+- **Lesson 07:** [মানুষের মস্তিষ্ক, স্মৃতি ও ঘুম — ঘুমালে আমাদের মাথায় কী ঘটে?](04-brain-senses-and-microbes/lesson-07-how-human-brain-memory-and-sleep-work.md) | [অডিও স্ক্রিপ্ট](04-brain-senses-and-microbes/lesson-07-audio-script.txt)
