@@ -1,6 +1,6 @@
 # Part 01: Zero to Literacy (গল্প, কৌতূহল ও প্রকৃতি পর্যবেক্ষণ)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ, জীবন্ত মাটি ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [মানুষের মস্তিষ্ক, স্মৃতি ও ঘুম — ঘুমালে আমাদের মাথায় কী ঘটে?](04-brain-senses-and-microbes/lesson-07-how-human-brain-memory-and-sleep-work.md) | [অডিও স্ক্রিপ্ট](04-brain-senses-and-microbes/lesson-07-audio-script.txt)
 - **Lesson 08:** [অদৃশ্য জগত — অণুজীব (Microbes), উপকারী ব্যাকটেরিয়া ও রোগ প্রতিরোধ ক্ষমতা](04-brain-senses-and-microbes/lesson-08-invisible-world-of-microbes-bacteria-and-immunity.md) | [অডিও স্ক্রিপ্ট](04-brain-senses-and-microbes/lesson-08-audio-script.txt)
 - **Lesson 09:** [সৌরজগৎ, নক্ষত্র ও পৃথিবী কেন প্রাণের জন্য এত অনন্য?](05-space-and-soil-ecosystems/lesson-09-solar-system-stars-and-why-earth-is-special.md) | [অডিও স্ক্রিপ্ট](05-space-and-soil-ecosystems/lesson-09-audio-script.txt)
+- **Lesson 10:** [মাটির নিচের জীবন্ত শহর — কেঁচো, শিকড়, Mycelium ও জৈব মাটির বিজ্ঞান](05-space-and-soil-ecosystems/lesson-10-living-city-under-soil-earthworms-roots-and-mycelium.md) | [অডিও স্ক্রিপ্ট](05-space-and-soil-ecosystems/lesson-10-audio-script.txt)
