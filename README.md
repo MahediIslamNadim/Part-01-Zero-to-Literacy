@@ -1,6 +1,6 @@
 # Part 01: Zero to Literacy (গল্প, কৌতূহল ও প্রকৃতি পর্যবেক্ষণ)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ, জীবন্ত মাটি ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ, জীবন্ত মাটি, শব্দ-আলো ও কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [অদৃশ্য জগত — অণুজীব (Microbes), উপকারী ব্যাকটেরিয়া ও রোগ প্রতিরোধ ক্ষমতা](04-brain-senses-and-microbes/lesson-08-invisible-world-of-microbes-bacteria-and-immunity.md) | [অডিও স্ক্রিপ্ট](04-brain-senses-and-microbes/lesson-08-audio-script.txt)
 - **Lesson 09:** [সৌরজগৎ, নক্ষত্র ও পৃথিবী কেন প্রাণের জন্য এত অনন্য?](05-space-and-soil-ecosystems/lesson-09-solar-system-stars-and-why-earth-is-special.md) | [অডিও স্ক্রিপ্ট](05-space-and-soil-ecosystems/lesson-09-audio-script.txt)
 - **Lesson 10:** [মাটির নিচের জীবন্ত শহর — কেঁচো, শিকড়, Mycelium ও জৈব মাটির বিজ্ঞান](05-space-and-soil-ecosystems/lesson-10-living-city-under-soil-earthworms-roots-and-mycelium.md) | [অডিও স্ক্রিপ্ট](05-space-and-soil-ecosystems/lesson-10-audio-script.txt)
+- **Lesson 11:** [শব্দ, কান ও কণ্ঠস্বর — বাতাসের অদৃশ্য ঢেউ কীভাবে আমাদের কানে গান ও কথা হয়ে শোনায়?](06-sound-light-and-animal-superpowers/lesson-11-sound-waves-ears-voice-and-how-animals-hear.md) | [অডিও স্ক্রিপ্ট](06-sound-light-and-animal-superpowers/lesson-11-audio-script.txt)
