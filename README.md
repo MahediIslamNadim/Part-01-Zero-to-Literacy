@@ -1,6 +1,6 @@
 # Part 01: Zero to Literacy (গল্প, কৌতূহল ও প্রকৃতি পর্যবেক্ষণ)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ, জীবন্ত মাটি, শব্দ-আলো, আগুন ও রান্নার বিজ্ঞান এবং কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় বিজ্ঞান, প্রকৃতি, মানবদেহ, মহাকাশ, জীবন্ত মাটি, শব্দ-আলো, আগুন ও রান্নার বিজ্ঞান, নদী-সমুদ্র ও জলজ প্রাণের বিজ্ঞান এবং কৌতূহলের জগত শুরু করার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -17,3 +17,4 @@
 - **Lesson 11:** [শব্দ, কান ও কণ্ঠস্বর — বাতাসের অদৃশ্য ঢেউ কীভাবে আমাদের কানে গান ও কথা হয়ে শোনায়?](06-sound-light-and-animal-superpowers/lesson-11-sound-waves-ears-voice-and-how-animals-hear.md) | [অডিও স্ক্রিপ্ট](06-sound-light-and-animal-superpowers/lesson-11-audio-script.txt)
 - **Lesson 12:** [আলো, চোখ, রঙধনু ও প্রাণীদের সুপারপাওয়ার (Light, Human Eye, Rainbows & Animal Superpowers)](06-sound-light-and-animal-superpowers/lesson-12-light-human-eye-rainbows-and-animal-superpowers.md) | [অডিও স্ক্রিপ্ট](06-sound-light-and-animal-superpowers/lesson-12-audio-script.txt)
 - **Lesson 13:** [আগুন, অক্সিজেন, তাপ ও রান্নার জাদু — আগুন কেন জ্বলে এবং কীভাবে খাবার রান্না হয়? (Fire, Oxygen, Heat & Everyday Kitchen Science)](07-earth-oceans-and-living-ecosystems/lesson-13-fire-oxygen-heat-and-how-cooking-works.md) | [অডিও স্ক্রিপ্ট](07-earth-oceans-and-living-ecosystems/lesson-13-audio-script.txt)
+- **Lesson 14:** [নদী, সমুদ্র, জোয়ার-ভাটা ও মাছ কীভাবে পানির নিচে শ্বাস নেয়? (Rivers, Oceans, Tides & Underwater Life)](07-earth-oceans-and-living-ecosystems/lesson-14-oceans-rivers-tides-and-how-fish-breathe-underwater.md) | [অডিও স্ক্রিপ্ট](07-earth-oceans-and-living-ecosystems/lesson-14-audio-script.txt)
